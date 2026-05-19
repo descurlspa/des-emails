@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #f4f0eb;
+  font-family: 'Nunito Sans', sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 24px 12px;
+}
+
+.email-wrapper {
+  width: 100%;
+  max-width: 600px;
+  background: #ffffff;
+}
+
+.header {
+  background: #2D5042;
+  padding: 20px 32px 16px;
+  text-align: center;
+}
+
+.logo-mark {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.logo-des {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 42px;
+  font-weight: 600;
+  color: #A7B69D;
+  letter-spacing: -1px;
+  line-height: 1;
+}
+
+.logo-curl {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 400;
+  color: #A7B69D;
+  letter-spacing: 4px;
+  line-height: 1;
+}
+
+.logo-spa {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  color: #A7B69D;
+  letter-spacing: 6px;
+  line-height: 1;
+  margin-top: 2px;
+}
+
+.hero {
+  background: #2D5042;
+  padding: 0 32px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-eyebrow {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #FEBD63;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.hero-headline {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 48px;
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 1.1;
+  margin-bottom: 10px;
+}
+
+.hero-headline em {
+  font-style: italic;
+  color: #A7B69D;
+}
+
+.hero-sub {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 14px;
+  color: #A7B69D;
+  line-height: 1.6;
+  margin-bottom: 28px;
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-image-block {
+  background: #1e3a2e;
+  border-radius: 12px;
+  height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 28px;
+}
+
+.hero-image-label {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 12px;
+  color: #A7B69D;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  opacity: 0.6;
+}
+
+.curl-decoration {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.08;
+  background: #A7B69D;
+}
+
+.c1 { width: 200px; height: 200px; top: -60px; right: -40px; }
+.c2 { width: 120px; height: 120px; bottom: -30px; left: -20px; }
+.c3 { width: 80px; height: 80px; top: 40px; left: 30px; }
+
+.cta-btn-primary {
+  display: inline-block;
+  background: #FEBD63;
+  color: #1a1a1a;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 14px 36px;
+  border-radius: 4px;
+}
+
+.section-divider {
+  height: 4px;
+  background: linear-gradient(90deg, #FEBD63 0%, #A7B69D 50%, #2D5042 100%);
+}
+
+.body-section {
+  padding: 40px 40px;
+  background: #ffffff;
+}
+
+.body-greeting {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-style: italic;
+  color: #2D5042;
+  margin-bottom: 20px;
+}
+
+.body-text {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 15px;
+  color: #333333;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.body-text strong {
+  color: #2D5042;
+  font-weight: 700;
+}
+
+.insight-block {
+  background: #f7f4ef;
+  border-left: 4px solid #FEBD63;
+  border-radius: 0 8px 8px 0;
+  padding: 20px 24px;
+  margin: 28px 0;
+}
+
+.insight-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  font-style: italic;
+  color: #2D5042;
+  line-height: 1.5;
+}
+
+.expect-section {
+  background: #f7f4ef;
+  padding: 36px 40px;
+}
+
+.section-label {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: #FEBD63;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  font-weight: 600;
+  color: #2D5042;
+  margin-bottom: 24px;
+  line-height: 1.2;
+}
+
+.expect-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.expect-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  border-top: 3px solid #A7B69D;
+}
+
+.expect-icon {
+  width: 36px;
+  height: 36px;
+  background: #2D5042;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.expect-title {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 800;
+  color: #2D5042;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.expect-desc {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 13px;
+  color: #666666;
+  line-height: 1.6;
+}
+
+.urgency-strip {
+  background: #2D5042;
+  padding: 24px 40px;
+  text-align: center;
+}
+
+.urgency-text {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 13px;
+  color: #A7B69D;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.urgency-text strong {
+  color: #FEBD63;
+}
+
+.signoff-section {
+  padding: 36px 40px;
+  background: #ffffff;
+}
+
+.signoff-text {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 15px;
+  color: #333333;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.signoff-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 24px;
+  font-style: italic;
+  color: #2D5042;
+  margin-bottom: 4px;
+}
+
+.signoff-title {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 12px;
+  color: #A7B69D;
+  letter-spacing: 1px;
+}
+
+.footer {
+  background: #1e3a2e;
+  padding: 32px 40px;
+  text-align: center;
+}
+
+.footer-tagline {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px;
+  font-style: italic;
+  color: #A7B69D;
+  margin-bottom: 20px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-link {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #A7B69D;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.footer-divider {
+  height: 1px;
+  background: rgba(167,182,157,0.2);
+  margin: 20px 0;
+}
+
+.footer-address {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 11px;
+  color: rgba(167,182,157,0.5);
+  line-height: 1.8;
+}
+
+.social-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.social-circle {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(167,182,157,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-circle svg {
+  width: 14px;
+  height: 14px;
+  fill: #A7B69D;
+}
+</style>
+</head>
+<body>
+<div class="email-wrapper">
+
+  <div class="header">
+    <div class="logo-mark">
+      <div class="logo-des">DES</div>
+      <div class="logo-curl">Curl</div>
+      <div class="logo-spa">SPA</div>
+    </div>
+  </div>
+
+  <div class="hero">
+    <div style="height:24px;"></div>
+    <p class="hero-eyebrow">June 2026 · Seasonal Alert</p>
+    <h1 class="hero-headline">Humidity is coming.<br><em>Is your hair ready?</em></h1>
+    <p class="hero-sub">Vancouver summers are stunning. The humidity, though? It has zero respect for your curl routine.</p>
+
+    <div class="hero-image-block">
+      <div class="curl-decoration c1"></div>
+      <div class="curl-decoration c2"></div>
+      <div class="curl-decoration c3"></div>
+      <span class="hero-image-label">[ Lifestyle photo — curly hair, summer setting ]</span>
+    </div>
+
+    <a href="[VAGARO_BOOKING_LINK]" class="cta-btn-primary">Book my summer appointment</a>
+  </div>
+
+  <div class="section-divider"></div>
+
+  <div class="body-section">
+    <p class="body-greeting">Hey gorgeous,</p>
+    <p class="body-text">Let's be honest — Vancouver summers are stunning. But the humidity? It has <strong>zero respect</strong> for your curl routine.</p>
+    <p class="body-text">Frizz. Puff. Undefined curls that had a plan in the morning and abandoned it by noon. Sound familiar?</p>
+    <div class="insight-block">
+      <p class="insight-text">"The way your hair behaves in summer has everything to do with what you did before summer started."</p>
+    </div>
+    <p class="body-text">A proper curl cut removes the weight that humidity loves to grab onto. The right shape lets moisture work <em>with</em> your curls instead of against them. That's exactly what we tailor to you at every appointment — your curl pattern, your lifestyle, your goals.</p>
+    <p class="body-text">We assess your hair, cut it to move with your texture, and send you home knowing exactly how to keep it looking great through every season — not just wash day.</p>
+  </div>
+
+  <div class="expect-section">
+    <p class="section-label">At your appointment</p>
+    <h2 class="section-title">Here's what we do for you</h2>
+    <div class="expect-grid">
+      <div class="expect-card">
+        <div class="expect-icon">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#A7B69D" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a6 6 0 0112 0v2"/></svg>
+        </div>
+        <p class="expect-title">Curl assessment</p>
+        <p class="expect-desc">We evaluate your pattern, porosity, and hair health before a single snip.</p>
+      </div>
+      <div class="expect-card">
+        <div class="expect-icon">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#A7B69D" stroke-width="2" stroke-linecap="round"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10"/><path d="M17 8C8 10 5.9 16.17 3.82 21"/></svg>
+        </div>
+        <p class="expect-title">Humidity-proof cut</p>
+        <p class="expect-desc">Shaped to remove weight while keeping your curl's natural bounce intact.</p>
+      </div>
+      <div class="expect-card">
+        <div class="expect-icon">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#A7B69D" stroke-width="2" stroke-linecap="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+        </div>
+        <p class="expect-title">Personalized routine</p>
+        <p class="expect-desc">You leave knowing exactly what to use — and how — for your curls at home.</p>
+      </div>
+      <div class="expect-card">
+        <div class="expect-icon">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#A7B69D" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <p class="expect-title">Scalp + health check</p>
+        <p class="expect-desc">Because healthy curls start from the root, not the ends.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="urgency-strip">
+    <p class="urgency-text">Summer is already booking up. <strong>If you've been putting off your appointment, now is the time.</strong><br>We'd hate for you to be scrambling in July.</p>
+    <a href="[VAGARO_BOOKING_LINK]" class="cta-btn-primary">Book my summer appointment →</a>
+  </div>
+
+  <div class="signoff-section">
+    <p class="signoff-text">Your curls are worth it. And we can't wait to see you.</p>
+    <p class="signoff-name">Destini</p>
+    <p class="signoff-title">Curl Expert · Certified Hair Loss Practitioner · DES Curl Spa</p>
+  </div>
+
+  <div class="footer">
+    <p class="footer-tagline">Where Curls Flourish.</p>
+    <div class="social-row">
+      <div class="social-circle">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+      </div>
+      <div class="social-circle">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.34 6.34 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.17 8.17 0 004.79 1.54V6.78a4.85 4.85 0 01-1.02-.09z"/></svg>
+      </div>
+      <div class="social-circle">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="[VAGARO_BOOKING_LINK]" class="footer-link">Book now</a>
+      <a href="[SHOPIFY_LINK]" class="footer-link">Shop products</a>
+      <a href="https://instagram.com/descurlspa" class="footer-link">Instagram</a>
+      <a href="[UNSUBSCRIBE_LINK]" class="footer-link">Unsubscribe</a>
+    </div>
+    <div class="footer-divider"></div>
+    <p class="footer-address">
+      DES Curl Spa Salon · 1243 Hamilton St, Vancouver BC<br>
+      © 2026 DES Curl Spa. All rights reserved.<br>
+      <span style="opacity:0.5">You're receiving this because you're part of our curl community.</span>
+    </p>
+  </div>
+
+</div>
+</body>
+</html>
