@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<title>Humidity is coming. Is your hair ready?</title>
+<style>
+  /* Reset */
+  body, table, td, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+  table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+  img { -ms-interpolation-mode: bicubic; border: 0; display: block; }
+  body { margin: 0; padding: 0; background-color: #F5F2EC; }
+
+  /* Fonts */
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Nunito+Sans:wght@300;400;600;700&display=swap');
+
+  /* Base */
+  .email-wrapper {
+    width: 100%;
+    background-color: #F5F2EC;
+    font-family: 'Nunito Sans', Arial, sans-serif;
+  }
+  .email-body {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #ffffff;
+  }
+
+  /* Header */
+  .header {
+    background-color: #2D5042;
+    padding: 28px 40px;
+    text-align: center;
+  }
+  .logo-text {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #A7B69D;
+    margin: 0 0 4px 0;
+  }
+  .logo-main {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: #ffffff;
+    margin: 0;
+    line-height: 1.1;
+  }
+  .logo-tagline {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 12px;
+    font-weight: 400;
+    font-style: italic;
+    color: #FEBD63;
+    letter-spacing: 2px;
+    margin: 6px 0 0 0;
+  }
+
+  /* Hero */
+  .hero {
+    background-color: #2D5042;
+    padding: 0 40px 36px 40px;
+    text-align: center;
+  }
+  .hero-divider {
+    width: 60px;
+    height: 1px;
+    background-color: #FEBD63;
+    margin: 0 auto 32px auto;
+  }
+  .hero-eyebrow {
+    font-family: 'Nunito Sans', Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: #FEBD63;
+    margin: 0 0 18px 0;
+  }
+  .hero-headline {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 48px;
+    font-weight: 500;
+    color: #ffffff;
+    line-height: 1.1;
+    margin: 0 0 20px 0;
+  }
+  .hero-headline em {
+    font-style: italic;
+    color: #FEBD63;
+  }
+  .hero-sub {
+    font-family: 'Nunito Sans', Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    color: #A7B69D;
+    line-height: 1.6;
+    margin: 0 0 32px 0;
+  }
+
+  /* IMAGE PLACEHOLDER — Hero */
+  .img-placeholder-hero {
+    width: 100%;
+    height: 320px;
+    background-color: #1E3A2E;
+    border: 2px dashed #FEBD63;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    position: relative;
+  }
+  .img-placeholder-hero .placeholder-label {
+    text-align: center;
+  }
+  .img-placeholder-hero .placeholder-label span {
+    display: block;
+    font-family: 'Nunito Sans', Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #FEBD63;
+    margin-bottom: 6px;
+  }
+  .img-placeholder-hero .placeholder-label p {
+    font-family: 'Nunito Sans', Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 300;
+    color: #A7B69D;
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  /* Wave divider */
+  .wave-divider {
+    display: block;
+    width: 100%;
+    line-height: 0;
+  }
+
+  /* Body content */
+  .content-section {
+    padding: 48px 48px 0 48px;
+    background-color: #ffffff;
+  }
+  .content-p {
+    font-family: 'Nunito Sans', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    color: #2C2C2C;
+    line-height: 1.8;
+    margin: 0 0 20px 0;
+  }
+  .content-p strong {
+    font-weight: 700;
+    color: #2D5042;
+  }
+
+  /* Callout box */
+  .callout-box {
+    margin: 32px 0;
+    background-color: #F5F2EC;
+    border-left: 3px solid #FEBD63;
+    padding: 24px 28px;
+  }
+  .callout-box p {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 20px;
+    font-weight: 400;
+    font-style: italic;
+    color: #2D5042;
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  /* IMAGE PLACEHOLDER — Mid Body */
+  .img-placeholder-mid {
+    width: 100%;
+    height: 260px;
+    background-color: #F0EDE5;
+    border: 2px dashed #A7B69D;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    margin: 32px 0;
+  }
+  .img-placeholder-mid .placeholder-label {
+    text-align: center;
+  }
+  .img-placeholder-mid .placeholder-label span {
+    display: block;
+    font-family: 'Nunito Sans', Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #2D5042;
+    margin-bottom: 6px;
+  }
+  .img-placeholder-mid .placeholder-label p {
+    font-family: 'Nunito Sans', Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 300;
+    color: #888888;
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  /* What we do section */
+  .what-we-do {
+    background-color: #2D5042;
+    padding: 40px 48px;
+    margin: 0;
+  }
+  .section-label {
+    font-family: 'Nunito Sans', Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #FEBD63;
+    margin: 0 0 16px 0;
+  }
+  .section-headline {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 30px;
+    font-weight: 500;
+    color: #ffffff;
+    line-height: 1.2;
+    margin: 0 0 24px 0;
+  }
+  .feature-row {
+    display: table;
+    width: 100%;
+    margin-bottom: 18px;
+  }
+  .feature-icon {
+    display: table-cell;
+    width: 36px;
+    vertical-align: top;
+    padding-top: 2px;
+  }
+  .feature-icon span {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #FEBD63;
+    margin-top: 6px;
+  }
+  .feature-text {
+    display: table-cell;
+    vertical-align: top;
+  }
+  .feature-title {
+    font-family: 'Nunito Sans', Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0 0 4px 0;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+  .feature-desc {
+    font-family: 'Nunito Sans', Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    color: #A7B69D;
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  /* CTA section */
+  .cta-section {
+    padding: 48px 48px 40px 48px;
+    background-color: #ffffff;
+    text-align: center;
+  }
+  .urgency-text {
+    font-family: 'Nunito Sans', Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #666666;
+    margin: 0 0 28px 0;
+    line-height: 1.7;
+  }
+  .cta-button {
+    display: inline-block;
+    background-color: #2D5042;
+    color: #ffffff;
+    font-family: 'Nunito Sans', Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 18px 40px;
+    border-radius: 0;
+  }
+  .cta-subtext {
+    font-family: 'Nunito Sans', Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    color: #999999;
+    margin: 16px 0 0 0;
+    font-style: italic;
+  }
+
+  /* Sign-off */
+  .signoff-section {
+    padding: 0 48px 48px 48px;
+    background-color: #ffffff;
+  }
+  .signoff-divider {
+    width: 40px;
+    height: 1px;
+    background-color: #FEBD63;
+    margin: 0 0 28px 0;
+  }
+  .signoff-text {
+    font-family: 'Nunito Sans', Arial, sans-serif;
+    font-size: 14px;
+    color: #2C2C2C;
+    line-height: 1.8;
+    margin: 0 0 6px 0;
+  }
+  /* Sign-off row: headshot + name side by side */
+  .signoff-row {
+    display: table;
+    width: 100%;
+    margin-top: 16px;
+  }
+  .signoff-headshot-cell {
+    display: table-cell;
+    width: 64px;
+    vertical-align: middle;
+    padding-right: 16px;
+  }
+  /* IMAGE PLACEHOLDER — Headshot */
+  .img-placeholder-headshot {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #F0EDE5;
+    border: 2px dashed #A7B69D;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+  .img-placeholder-headshot span {
+    font-family: 'Nunito Sans', Arial, sans-serif;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #A7B69D;
+    text-align: center;
+    line-height: 1.3;
+    padding: 4px;
+  }
+  .signoff-name-cell {
+    display: table-cell;
+    vertical-align: middle;
+  }
+  .signoff-name {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 22px;
+    font-weight: 500;
+    font-style: italic;
+    color: #2D5042;
+    margin: 0 0 4px 0;
+  }
+  .signoff-credentials {
+    font-family: 'Nunito Sans', Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #A7B69D;
+    margin: 0;
+  }
+
+  /* Footer */
+  .footer {
+    background-color: #2D5042;
+    padding: 36px 40px;
+    text-align: center;
+  }
+  .footer-logo {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: #A7B69D;
+    margin: 0 0 6px 0;
+    text-transform: uppercase;
+  }
+  .footer-tagline {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 12px;
+    font-style: italic;
+    color: #FEBD63;
+    margin: 0 0 20px 0;
+  }
+  .footer-address {
+    font-family: 'Nunito Sans', Arial, sans-serif;
+    font-size: 11px;
+    color: #6B8A72;
+    line-height: 1.8;
+    margin: 0 0 20px 0;
+  }
+  .footer-links {
+    font-family: 'Nunito Sans', Arial, sans-serif;
+    font-size: 11px;
+    color: #6B8A72;
+    margin: 0;
+  }
+  .footer-links a {
+    color: #6B8A72;
+    text-decoration: underline;
+  }
+
+  /* Mobile */
+  @media only screen and (max-width: 620px) {
+    .email-body { width: 100% !important; }
+    .hero { padding: 0 24px 28px 24px !important; }
+    .hero-headline { font-size: 36px !important; }
+    .img-placeholder-hero { height: 220px !important; }
+    .img-placeholder-mid { height: 200px !important; }
+    .content-section { padding: 36px 24px 0 24px !important; }
+    .what-we-do { padding: 36px 24px !important; }
+    .cta-section { padding: 36px 24px 32px 24px !important; }
+    .signoff-section { padding: 0 24px 40px 24px !important; }
+    .header { padding: 24px 24px !important; }
+    .footer { padding: 28px 24px !important; }
+    .cta-button { padding: 16px 28px !important; font-size: 12px !important; }
+  }
+</style>
+</head>
+<body>
+<div class="email-wrapper">
+<table class="email-body" cellpadding="0" cellspacing="0" border="0" align="center">
+
+  <!-- HEADER / LOGO -->
+  <tr>
+    <td class="header">
+      <p class="logo-text">DES Curl Spa</p>
+      <p class="logo-main">Destini Maighan-Manaog</p>
+      <p class="logo-tagline">Where Curls Flourish</p>
+    </td>
+  </tr>
+
+  <!-- HERO TEXT -->
+  <tr>
+    <td class="hero">
+      <div class="hero-divider"></div>
+      <p class="hero-eyebrow">Pre-Summer Appointment</p>
+      <h1 class="hero-headline">Humidity is coming.<br><em>Is your hair ready?</em></h1>
+      <p class="hero-sub">Book before we fill up for the season.</p>
+    </td>
+  </tr>
+
+  <!-- IMAGE 1: HERO IMAGE -->
+  <!-- Replace src with your hosted image URL. Recommended: full-width shot of a client
+       with beautiful defined curls — aspirational, summery, confident. 600×320px minimum. -->
+  <tr>
+    <td style="background-color: #2D5042; padding: 0; line-height: 0; font-size: 0;">
+      <div class="img-placeholder-hero">
+        <div class="placeholder-label">
+          <span>&#128247; Image 1 — Hero Photo</span>
+          <p>Full-width client photo with beautiful,<br>defined curls. Summery, confident energy.<br>Recommended: 600 &times; 320px</p>
+        </div>
+      </div>
+      <!-- LIVE VERSION: replace the div above with:
+      <img src="YOUR_HERO_IMAGE_URL" width="600" alt="Client with beautiful defined curls at DES Curl Spa" style="display:block;width:100%;max-width:600px;" />
+      -->
+    </td>
+  </tr>
+
+  <!-- WAVE TRANSITION -->
+  <tr>
+    <td style="background-color: #2D5042; line-height: 0; font-size: 0;">
+      <svg class="wave-divider" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 40" preserveAspectRatio="none" style="display:block;width:100%;height:40px;">
+        <path d="M0,0 C150,40 450,40 600,0 L600,40 L0,40 Z" fill="#ffffff"/>
+      </svg>
+    </td>
+  </tr>
+
+  <!-- BODY COPY -->
+  <tr>
+    <td class="content-section">
+      <p class="content-p">Let's be honest. Vancouver summers are stunning. But the humidity? It has zero respect for your curl routine.</p>
+      <p class="content-p">Frizz. Puff. Undefined curls that had a plan in the morning and abandoned it by noon. Sound familiar?</p>
+
+      <!-- Callout -->
+      <div class="callout-box">
+        <p>Here's what most people don't realize: the way your hair behaves in summer has a lot to do with what you did before summer started.</p>
+      </div>
+
+      <!-- IMAGE 2: MID-BODY SALON IN-ACTION -->
+      <!-- Replace with a behind-the-scenes salon photo: stylist working on a client's curls.
+           Reinforces expert trust right as the copy pivots to the service explanation.
+           Recommended: 504 × 260px (accounts for 48px padding each side). -->
+      <div class="img-placeholder-mid">
+        <div class="placeholder-label">
+          <span>&#9986;&#65039; Image 2 — Salon In-Action</span>
+          <p>Stylist working on a client's curls.<br>Behind-the-scenes, warm and expert.<br>Recommended: 504 &times; 260px</p>
+        </div>
+      </div>
+      <!-- LIVE VERSION: replace the div above with:
+      <img src="YOUR_SALON_ACTION_IMAGE_URL" width="504" alt="Destini working on a client's curls at DES Curl Spa" style="display:block;width:100%;max-width:504px;margin:32px 0;" />
+      -->
+
+      <p class="content-p">A proper curl cut removes the weight from split ends that humidity loves to grab onto. The right products create a barrier so moisture works <strong>with</strong> your curls instead of against them.</p>
+    </td>
+  </tr>
+
+  <!-- WHAT WE DO SECTION -->
+  <tr>
+    <td>
+      <table cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color: #ffffff;">
+        <tr><td style="height: 36px; font-size: 0; line-height: 0;">&nbsp;</td></tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td class="what-we-do">
+      <p class="section-label">At every appointment</p>
+      <h2 class="section-headline">We do the work so summer doesn't undo it.</h2>
+
+      <div class="feature-row">
+        <div class="feature-icon"><span></span></div>
+        <div class="feature-text">
+          <p class="feature-title">Hair Assessment</p>
+          <p class="feature-desc">We assess your curl pattern, porosity, and scalp health before we touch a single strand.</p>
+        </div>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature-icon"><span></span></div>
+        <div class="feature-text">
+          <p class="feature-title">Precision Curl Cut</p>
+          <p class="feature-desc">Cut to work with your natural pattern, not against it, so your shape holds even on humid days.</p>
+        </div>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature-icon"><span></span></div>
+        <div class="feature-text">
+          <p class="feature-title">Take-Home Guidance</p>
+          <p class="feature-desc">You leave knowing exactly how to maintain your curls through every season, not just guessing.</p>
+        </div>
+      </div>
+    </td>
+  </tr>
+
+  <!-- CTA -->
+  <tr>
+    <td class="cta-section">
+      <p class="urgency-text">Summer is already booking up. If you've been putting off your appointment, now is the time.</p>
+      <a href="YOUR_VAGARO_BOOKING_LINK" class="cta-button">Book My Summer Appointment</a>
+      <p class="cta-subtext">Online booking via Vagaro &mdash; takes less than 2 minutes.</p>
+    </td>
+  </tr>
+
+  <!-- SIGN-OFF -->
+  <tr>
+    <td class="signoff-section">
+      <div class="signoff-divider"></div>
+      <p class="signoff-text">Your curls are worth it.</p>
+      <p class="signoff-text">With love,</p>
+
+      <!-- Sign-off row: headshot + name -->
+      <div class="signoff-row">
+
+        <!-- IMAGE 3: DESTINI HEADSHOT -->
+        <!-- Replace with a circular headshot of Destini. Warm, professional, approachable.
+             Recommended: 60×60px displayed, source at 120×120px for retina. -->
+        <div class="signoff-headshot-cell">
+          <div class="img-placeholder-headshot">
+            <span>Photo<br>Destini</span>
+          </div>
+          <!-- LIVE VERSION: replace the div above with:
+          <img src="YOUR_DESTINI_HEADSHOT_URL" width="60" height="60" alt="Destini Maighan-Manaog" style="display:block;width:60px;height:60px;border-radius:50%;object-fit:cover;" />
+          -->
+        </div>
+
+        <div class="signoff-name-cell">
+          <p class="signoff-name">Destini + the DES Curl Spa team</p>
+          <p class="signoff-credentials">Curl Expert &amp; Certified Hair Loss Practitioner</p>
+        </div>
+
+      </div>
+    </td>
+  </tr>
+
+  <!-- FOOTER -->
+  <tr>
+    <td class="footer">
+      <p class="footer-logo">DES Curl Spa Salon</p>
+      <p class="footer-tagline">Where Curls Flourish</p>
+      <p class="footer-address">
+        1243 Hamilton St, Vancouver, BC<br>
+        descurlspa.com
+      </p>
+      <p class="footer-links">
+        <a href="#">Unsubscribe</a> &nbsp;&bull;&nbsp;
+        <a href="#">View in browser</a> &nbsp;&bull;&nbsp;
+        <a href="#">Privacy Policy</a>
+      </p>
+    </td>
+  </tr>
+
+</table>
+</div>
+</body>
+</html>
